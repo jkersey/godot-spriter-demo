@@ -30,7 +30,9 @@ func punch() -> void:
 	_punching = true
 	_walking = false
 	_path.clear()
-	sprite.play("punch_" + _facing)
+	var anim_name := "punch_" + _facing
+	sprite.sprite_frames.set_animation_loop(anim_name, false)
+	sprite.play(anim_name)
 	await sprite.animation_finished
 	_punching = false
 	_play_idle()
