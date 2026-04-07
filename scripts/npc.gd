@@ -24,14 +24,18 @@ func _step() -> void:
 
 
 func _start_random_walk() -> void:
-	while true:
+	while is_inside_tree():
 		await _wait_for_idle()
+		if not is_inside_tree():
+			return
 		await get_tree().create_timer(randf_range(1.0, 3.0)).timeout
+		if not is_inside_tree():
+			return
 		walk_to(_random_tile())
 
 
 func _wait_for_idle() -> void:
-	while _walking or _punching:
+	while (_walking or _punching) and is_inside_tree():
 		await get_tree().process_frame
 
 
