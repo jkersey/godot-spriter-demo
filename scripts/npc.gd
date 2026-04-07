@@ -1,5 +1,5 @@
 class_name NPC
-extends Character
+extends "res://scripts/character.gd"
 
 var _player: Character
 

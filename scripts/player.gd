@@ -1,1 +1,1 @@
-extends Character
+extends "res://scripts/character.gd"
