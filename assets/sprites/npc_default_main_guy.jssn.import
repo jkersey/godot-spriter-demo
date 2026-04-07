@@ -1,0 +1,14 @@
+[remap]
+
+importer="spriter.spriteframes"
+type="SpriteFrames"
+uid="uid://x8p20e1o81bt"
+path="res://.godot/imported/npc_default_main_guy.jssn-012c99f4632e6c4c5481f582b1840fe3.res"
+
+[deps]
+
+source_file="res://assets/sprites/npc_default_main_guy.jssn"
+dest_files=["res://.godot/imported/npc_default_main_guy.jssn-012c99f4632e6c4c5481f582b1840fe3.res"]
+
+[params]
+

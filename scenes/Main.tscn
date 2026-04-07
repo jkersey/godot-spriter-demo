@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bl18pmoaxuj1l"]
+
+[ext_resource type="PackedScene" uid="uid://cp0u4g882yhty" path="res://scenes/Player.tscn" id="1"]
+[ext_resource type="Script" uid="uid://bxilur8qngxhp" path="res://scripts/main.gd" id="2"]
+
+[node name="Main" type="Node2D" unique_id=1985360542]
+script = ExtResource("2")
+
+[node name="TileMap" type="TileMap" parent="." unique_id=372287391]
+format = 2
+
+[node name="Player" parent="." unique_id=821068307 instance=ExtResource("1")]

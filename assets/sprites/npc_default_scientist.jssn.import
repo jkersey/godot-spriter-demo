@@ -1,0 +1,14 @@
+[remap]
+
+importer="spriter.spriteframes"
+type="SpriteFrames"
+uid="uid://bcnfokldsmyix"
+path="res://.godot/imported/npc_default_scientist.jssn-56b3e1a420dd4ec16413ad57282a1797.res"
+
+[deps]
+
+source_file="res://assets/sprites/npc_default_scientist.jssn"
+dest_files=["res://.godot/imported/npc_default_scientist.jssn-56b3e1a420dd4ec16413ad57282a1797.res"]
+
+[params]
+
