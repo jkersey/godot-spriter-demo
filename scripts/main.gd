@@ -1,7 +1,8 @@
 extends Node2D
 
 @onready var tilemap: TileMap = $TileMap
-@onready var player: Node2D = $Player
+@onready var player: Character = $Player
+@onready var npc: NPC = $NPC
 
 
 func _ready() -> void:
@@ -11,6 +12,16 @@ func _ready() -> void:
 	var map_center := tilemap.map_to_local(Vector2i(10, 10))
 	tilemap.position = viewport_center - map_center
 	player.setup(tilemap, Vector2i(10, 10))
+	var npc_start := _random_start_tile()
+	npc.setup(tilemap, npc_start, player)
+
+
+func _random_start_tile() -> Vector2i:
+	var player_tile := Vector2i(10, 10)
+	var tile := Vector2i(randi_range(0, 19), randi_range(0, 19))
+	while tile == player_tile:
+		tile = Vector2i(randi_range(0, 19), randi_range(0, 19))
+	return tile
 
 
 func _create_floor_tileset() -> TileSet:

@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cp0u4g882yhty" path="res://scenes/Player.tscn" id="1"]
 [ext_resource type="Script" uid="uid://bxilur8qngxhp" path="res://scripts/main.gd" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/NPC.tscn" id="3"]
 
 [node name="Main" type="Node2D" unique_id=1985360542]
 script = ExtResource("2")
@@ -10,3 +11,5 @@ script = ExtResource("2")
 format = 2
 
 [node name="Player" parent="." unique_id=821068307 instance=ExtResource("1")]
+
+[node name="NPC" parent="." instance=ExtResource("3")]
