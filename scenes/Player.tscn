@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cp0u4g882yhty"]
 
 [ext_resource type="Script" uid="uid://cig762v1iytr7" path="res://scripts/player.gd" id="1"]
-[ext_resource type="SpriteFrames" uid="uid://ba0472jt2dmqs" path="res://npc_default_main_guy.jssn" id="2_v6fml"]
+[ext_resource type="SpriteFrames" uid="uid://ba0472jt2dmqs" path="res://assets/sprites/npc_default_main_guy.jssn" id="2_v6fml"]
 
 [node name="Player" type="Node2D" unique_id=1787661107]
 script = ExtResource("1")
