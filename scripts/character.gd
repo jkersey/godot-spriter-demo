@@ -82,6 +82,10 @@ func _step() -> void:
 	tween.tween_callback(_step)
 
 
+func _process(_delta: float) -> void:
+	z_index = int(global_position.y)
+
+
 func _play_idle() -> void:
 	sprite.play("idle_" + _facing)
 
